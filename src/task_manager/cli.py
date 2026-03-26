@@ -56,3 +56,5 @@ def run_cli():
             print("Ошибка ввода")
 
 
+if __name__ == "__main__":
+    run_cli()

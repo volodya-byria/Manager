@@ -4,7 +4,7 @@ class Task:
         self.title = title
         self.status = status
 
-    def to_dict(self)->dict:
+    def to_dict(self) -> dict:
         return {
             "id" : self.task_id,
             "title" : self.title,
